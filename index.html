@@ -41,6 +41,26 @@
                 <p>Errors: <span id="errors">0</span></p>
             </div>
 
+            <!-- present: sudden death mode message-->
+            <div class="sudden-death">
+                <label>
+                    <input type="checkbox" id="sudden-death">
+                    Sudden Death Mode
+                </label>
+                <p>More than 3 mistakes will reset the test.</p>
+            </div>
+
+            <!-- present: difficulty level selection -->
+            <div class="difficulty">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+
+
             <!-- display the three fastest scores -->
             <section class="leaderboard">
                 <h2>Top 3 Fastest Scores</h2>
