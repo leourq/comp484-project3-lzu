@@ -28,22 +28,22 @@ const easyParagraphs = [
     "Charizard can fly and breathe fire.",
     "Lucario can sense the aura of others.",
     "Mewtwo has powerful psychic abilities.",
-    "Magikarp evolves into Gyarados."
+    "Magikarp used Splash."
 ];
 const paragraphs = [
-    "Pikachu, the electric mouse Pokemon, is known for its ability to generate electricity. It can store electricity in its cheeks and release it in powerful electric attacks.",
-    "Charizard, the last evolution of Charmander, is a fire and flying type Pokemon. It can breathe intense flames and has the ability to fly at high speeds.",
-    "Lucario can sense the aura of living things around it. This ability allows it to understand the emotions and movements of its opponents.",
-    "Mewtwo, the legendary Pokemon, was created through genetic manipulation. It possesses incredible psychic powers and is known for its intelligence and strength.",
-    "Magikarp is often considered one of the weakest Pokemon in battle. With enough training and patience, it evolves into the powerful Gyarados."
+    "Pikachu generates electricity in its cheeks, allowing it to release powerful attacks.",
+    "Charizard is a powerful Fire and Flying type Pokemon that searches for challenging opponents.",
+    "Lucario can detect aura, allowing it to understand the emotions of nearby creatures.",
+    "Mewtwo was created through genetic experiments, giving it powerful psychic abilities.",
+    "Although Magikarp is considered weak, it eventually evolves into the powerful Gyarados."
 ];
 // present: paragraphs for hard difficulty
 const hardParagraphs = [
-    "Pikachu generates electricity through specialized organs in its cheeks, allowing it to release powerful electrical attacks against opponents.",
-    "Charizard is a powerful Fire and Flying type Pokemon that travels across different regions searching for challenging opponents.",
-    "Lucario possesses the extraordinary ability to detect aura, allowing it to understand the emotions and movements of nearby creatures.",
-    "Mewtwo was created through advanced genetic experiments, resulting in extraordinary intelligence and devastating psychic abilities.",
-    "Although Magikarp is considered extremely weak, its transformation into Gyarados demonstrates the incredible potential of Pokemon evolution."
+    'Pikachu is an Electric-type Pokemon; its signature move, "Thunderbolt", delivers a powerful electrical attack. Despite its small size, Pikachu can defeat much larger opponents.',
+    'Charizard is a Fire/Flying-type Pokemon; its wings allow it to travel long distances. Its powerful move, "Flamethrower", can overwhelm opponents in high-intensity battles.',
+    'Lucario is a Fighting/Steel-type Pokemon; it uses a mysterious energy called "aura" to detect nearby opponents. Its signature move (Aura Sphere) is a powerful long-range attack.',
+    'Mewtwo was created through genetic experiments; scientists attempted to develop the "ultimate Pokemon". Its extraordinary psychic abilities make it a highly dangerous, unpredictable opponent.',
+    'Magikarp is often described as "weak" or "useless"; however, its evolution tells a different story. At level 20, Magikarp evolves into Gyarados - a powerful Water/Flying-type Pokemon.'
 ];
 
 // Add leading zero to numbers 9 or below (purely for aesthetics):
@@ -71,7 +71,7 @@ function calculateWPM() {
 function runTimer() {
 
     // PRESENT DIFFICULTY: change the timer speed based on difficulty
-    
+
     let timerSpeed = 1;
 
     if (difficulty.value === "medium") {
